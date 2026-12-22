@@ -1,0 +1,58 @@
+@media (max-width: 1060px) {
+    .container { width: calc(100% - 64px); }
+    .nav-shell { gap: 1rem; }
+    .nav-shell .brand img { width: 175px; }
+    .navigation { gap: 1.1rem; }
+    .job-card { padding: 1.2rem; }
+}
+@media (max-width: 850px) {
+    :root { --header: 70px; }
+    .nav-shell .brand img { width: 174px; }
+    .navigation {
+        position: absolute; top: 100%; left: 0; right: 0; display: none; padding: 1rem 2rem 1.25rem;
+        flex-direction: column; align-items: stretch; gap: 0; background: var(--ink);
+        border-bottom: 1px solid #c7a25845; box-shadow: 0 8px 15px #0003;
+        max-height: calc(100dvh - var(--header)); overflow: auto;
+    }
+    .navigation.is-open { display: flex; }
+    .navigation > a:not(.button) { padding: .62rem .25rem; }
+    .menu-toggle { display: inline-flex; margin-left: auto; }
+    .desktop-apply { display: none; }
+    .mobile-apply { display: inline-flex; margin-top: .5rem; align-self: start; }
+    .job-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .hero::after { background: linear-gradient(90deg, #0d0d0df0 0%, #0d0d0d99 45%, #0d0d0d30 100%), linear-gradient(0deg, #0d0d0db3, transparent 37%); }
+    .about-grid, .contact-grid { gap: 2rem; }
+}
+@media (max-width: 640px) {
+    .container { width: calc(100% - 38px); }
+    .nav-shell .brand img { width: 158px; }
+    .navigation { padding-inline: 19px; }
+    .section { padding-block: 55px; }
+    .hero-picture img { object-position: center 23%; }
+    .hero::after { background: linear-gradient(0deg, #0d0d0d 0%, #0d0d0de8 20%, #0d0d0d9e 48%, #0d0d0d05 100%); }
+    .hero-inner { min-height: clamp(540px, 140vw, 650px); align-items: end; padding-block: 145px 74px; }
+    .hero h1 { font-size: clamp(3.16rem, 12vw, 5rem); }
+    .hero .kicker { margin-bottom: .75rem; }
+    .hero-subtitle { margin-top: .85rem; }
+    .hero-actions { margin-top: 1.1rem; }
+    .hero-actions .button { min-height: 44px; font-size: .81rem; padding-inline: .72rem; gap: .4rem; }
+    .hero-location { left: 0; right: auto; bottom: 1.1rem; }
+    .openings-intro { align-items: start; flex-direction: column; gap: .75rem; }
+    .section-intro { margin-bottom: 1.4rem; }
+    .job-grid, .benefit-grid, .about-grid, .contact-grid { grid-template-columns: minmax(0, 1fr); }
+    .job-grid, .benefit-grid { gap: .75rem; }
+    .job-card { padding: 1.1rem; }
+    .about-grid { gap: 1.6rem; }
+    .footer-content { flex-direction: column; align-items: start; padding-right: 45px; }
+    .footer-content img { width: 150px; }
+    .whatsapp-float { right: .75rem; bottom: .8rem; width: 46px; height: 46px; }
+    .registration { width: calc(100% - 20px); max-height: 92dvh; }
+    .dialog-header { padding: 1rem 3.8rem 1rem 1rem; }
+    .dialog-header .kicker { font-size: .6rem; }
+    .dialog-close { width: 38px; height: 38px; right: .65rem; top: .65rem; }
+    #application-form, .application-success { padding: 1rem; }
+}
+@media (max-width: 485px) {
+    .field-grid { grid-template-columns: minmax(0, 1fr); }
+}
+

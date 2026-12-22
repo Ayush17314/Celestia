@@ -1,0 +1,11 @@
+/.env
+/.env.*
+!/.env.example
+/.local/
+/vendor/
+/storage/*
+!/storage/.gitkeep
+*.xlsx
+*.log
+__pycache__/
+

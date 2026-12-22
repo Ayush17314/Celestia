@@ -1,0 +1,15 @@
+{
+  "name": "celestia/careers",
+  "description": "Celestia aviation and hospitality recruitment website",
+  "type": "project",
+  "require": {
+    "php": "^8.2",
+    "phpoffice/phpspreadsheet": "^5.13",
+    "vlucas/phpdotenv": "^5.6"
+  },
+  "config": {
+    "sort-packages": true,
+    "platform": {"php": "8.2.37"}
+  }
+}
+

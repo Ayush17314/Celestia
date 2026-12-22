@@ -1,0 +1,3 @@
+# Point the Apache document root at public/. Deny access if the project root is exposed by mistake.
+Require all denied
+
